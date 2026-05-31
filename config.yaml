@@ -1,0 +1,8 @@
+path: /Users/michaeljohnortega/Downloads/Drowsy Driver Dataset.v7i.yolov8/data
+train: train/images
+val: validate/images
+#test: test/images
+
+names:
+  0: Awake
+  1: Asleep
